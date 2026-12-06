@@ -77,6 +77,11 @@ export default function Navigation({
             active={pathname === "/dashboard/rounds"}
           />
           <NavItem
+            href="/dashboard/courses"
+            text="Courses"
+            active={pathname === "/dashboard/courses"}
+          />
+          <NavItem
             href="/dashboard/handicap"
             text="Handicap History"
             active={pathname === "/dashboard/handicap"}
