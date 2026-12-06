@@ -3,6 +3,8 @@ import UserAvatar from "../../user-avatar/user-avatar";
 import { auth0 } from "@/lib/auth0";
 import SignOutButton from "../../sign-out-button/sign-out-button";
 import { ThemeToggle } from "../../theme/theme-toggle";
+import styles from "./user-menu.module.css";
+import UserName from "../../user/user-name";
 
 export default function UserMenu({
   session,
@@ -14,9 +16,17 @@ export default function UserMenu({
       <PopoverButton>
         <UserAvatar session={session} />
       </PopoverButton>
-      <PopoverPanel anchor="bottom" className="flex flex-col">
-        <ThemeToggle />
-        <SignOutButton />
+      <PopoverPanel
+        anchor="bottom start"
+        className={`flex flex-col ${styles.userMenu}`}
+      >
+        <div className="flex flex-col items-center justify-center gap-2 pb-4">
+          <UserName session={session} />
+        </div>
+        <div className="flex flex-row items-center justify-center gap-2">
+          <ThemeToggle />
+          <SignOutButton />
+        </div>
       </PopoverPanel>
     </Popover>
   );
