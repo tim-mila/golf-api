@@ -48,12 +48,3 @@ body {
   color: var(--foreground);
   font-family: var(--font-sans);
 }
-
-.dashboard-card {
-  display: grid;
-  gap: 1rem;
-  padding: 2rem;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-card);
-}
