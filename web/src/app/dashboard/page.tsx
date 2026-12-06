@@ -20,7 +20,7 @@ export default async function Dashboard() {
       <Card subtitle="Season Summary">
         <SeasonSummary />
       </Card>
-      <Card subtitle="Rounds List">
+      <Card props={{ className: "md:col-span-2" }} subtitle="Rounds List">
         <RoundsList />
       </Card>
     </main>
