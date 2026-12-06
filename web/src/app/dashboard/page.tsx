@@ -3,6 +3,7 @@ import { redirect } from "next/navigation";
 import HandicapIndex from "../components/handicap-index/handicap-index";
 import SeasonSummary from "../components/season-summary/season-summary";
 import RoundsList from "../components/rounds-list/rounds-list";
+import Card from "../components/card/card";
 
 export default async function Dashboard() {
   const session = await auth0.getSession();
@@ -13,15 +14,15 @@ export default async function Dashboard() {
 
   return (
     <main className="grid grid-cols-1 md:grid-cols-[2fr_3fr] gap-6 p-8">
-      <div className="dashboard-card">
+      <Card subtitle="Handicap Index">
         <HandicapIndex />
-      </div>
-      <div className="dashboard-card">
+      </Card>
+      <Card subtitle="Season Summary">
         <SeasonSummary />
-      </div>
-      <div className="dashboard-card md:col-span-2">
+      </Card>
+      <Card subtitle="Rounds List">
         <RoundsList />
-      </div>
+      </Card>
     </main>
   );
 }
