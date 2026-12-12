@@ -1,10 +1,10 @@
 import { Popover, PopoverButton, PopoverPanel } from "@headlessui/react";
-import UserAvatar from "../../user-avatar/user-avatar";
+import UserAvatar from "@/lib/components/user-avatar/user-avatar";
 import { auth0 } from "@/lib/auth0";
-import SignOutButton from "../../sign-out-button/sign-out-button";
-import { ThemeToggle } from "../../theme/theme-toggle";
+import SignOutButton from "@/lib/components/sign-out-button/sign-out-button";
+import { ThemeToggle } from "@/lib/components/theme/theme-toggle";
 import styles from "./user-menu.module.css";
-import UserName from "../../user/user-name";
+import UserName from "@/lib/components/user/user-name";
 
 export default function UserMenu({
   session,

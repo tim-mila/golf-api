@@ -1,5 +1,5 @@
 import { CourseDto, courseList } from "@/lib/api/generated";
-import { getApiClient } from "../api/server";
+import { getApiClient } from "@/lib/api/server";
 
 async function getCoursesList(): Promise<CourseDto[]> {
   const client = await getApiClient();
