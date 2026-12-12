@@ -1,7 +1,7 @@
 "use client";
 
 import { useTheme } from "next-themes";
-import Button from "../button/button";
+import Button from "@/lib/components/button/button";
 
 const DARK: string = "dark";
 const LIGHT: string = "light";
