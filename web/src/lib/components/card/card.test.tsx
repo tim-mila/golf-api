@@ -1,6 +1,6 @@
 import { describe, expect, test } from "vitest";
 import { render, screen } from "@testing-library/react";
-import Card from "./card";
+import Card from "@/lib/components/card/card";
 
 describe("renders card component", () => {
   test("renders children", () => {
