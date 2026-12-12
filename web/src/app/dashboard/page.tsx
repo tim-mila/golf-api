@@ -1,8 +1,8 @@
 import { auth0 } from "@/lib/auth0";
 import { redirect } from "next/navigation";
-import HandicapIndex from "../components/handicap-index/handicap-index";
-import SeasonSummary from "../components/season-summary/season-summary";
-import RoundsList from "../components/rounds-list/rounds-list";
+import HandicapIndex from "@/lib/components/handicap-index/handicap-index";
+import SeasonSummary from "@/lib/components/season-summary/season-summary";
+import RoundsList from "@/lib/components/rounds-list/rounds-list";
 import Card from "@/lib/components/card/card";
 
 export default async function Dashboard() {

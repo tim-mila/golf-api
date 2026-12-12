@@ -1,4 +1,4 @@
-import CoursesList from "@/app/components/courses-list/courses-list";
+import CoursesList from "@/lib/components/courses-list/courses-list";
 import Page from "@/lib/components/page/page";
 import { getCoursesList } from "@/lib/services/courses";
 
