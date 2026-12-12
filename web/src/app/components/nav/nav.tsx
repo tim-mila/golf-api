@@ -5,7 +5,7 @@ import { useState } from "react";
 import UserName from "../user/user-name";
 import NavItem from "./nav-item/nav-item";
 import { usePathname } from "next/navigation";
-import LinkButton from "../link-button/link-button";
+import LinkButton from "../../../lib/components/link-button/link-button";
 import { ThemeToggle } from "../../../lib/components/theme/theme-toggle";
 import UserMenu from "./user-menu/user-menu";
 
