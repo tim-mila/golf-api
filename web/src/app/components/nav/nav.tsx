@@ -2,7 +2,7 @@
 
 import type { auth0 } from "@/lib/auth0";
 import { useState } from "react";
-import UserName from "../user/user-name";
+import UserName from "../../../lib/components/user/user-name";
 import NavItem from "./nav-item/nav-item";
 import { usePathname } from "next/navigation";
 import LinkButton from "../../../lib/components/link-button/link-button";
