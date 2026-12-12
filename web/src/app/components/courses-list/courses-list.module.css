@@ -1,0 +1,29 @@
+.tableWrap {
+  overflow-x: auto; /* wide tables scroll inside the card, not the page */
+  width: 100%;
+}
+
+.dataTable {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+}
+
+.dataTable th,
+.dataTable td {
+  text-align: left;
+  padding: 16px 12px;
+}
+
+.dataTable th {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--label);
+}
+
+.dataTable td {
+  font-size: 15px;
+  border-top: 1px solid var(--divider); /* also draws the line under the header */
+}
