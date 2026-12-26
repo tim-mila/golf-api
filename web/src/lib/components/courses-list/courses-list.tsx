@@ -1,4 +1,5 @@
 import { CourseDto } from "@/lib/api/generated";
+import { Pencil } from "lucide-react";
 import styles from "./courses-list.module.css";
 
 export default function CoursesList({ courses }: { courses: CourseDto[] }) {
@@ -23,6 +24,15 @@ export default function CoursesList({ courses }: { courses: CourseDto[] }) {
               <td>{course.course}</td>
               <td>
                 {course.city}, {course.state}
+              </td>
+              <td>
+                <a
+                  href={`/dashboard/courses/${course.courseId}`}
+                  aria-label={`Edit ${course.course}`}
+                  className={styles.viewButton}
+                >
+                  <Pencil size={16} strokeWidth={1.75} aria-hidden="true" />
+                </a>
               </td>
             </tr>
           ))}

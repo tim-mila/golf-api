@@ -11,6 +11,9 @@
   --divider: #eceee8; /* table row lines */
   --accent: #2f6b4f; /* buttons, active nav, positive trend */
   --accent-hover: #245640; /* button hover */
+  --danger: #9b3b32; /* warning */
+  --accent-foreground: #ffffff; /* text on accent buttons */
+  --input: #cfd3cb; /* form field borders */
 }
 
 /* 🟢 Integrate the dark theme by overriding the variables here */
@@ -25,13 +28,27 @@
   --divider: #18251f; /* Subtle dark rows */
   --accent: #43966f; /* Slightly brighter accent for dark background visibility */
   --accent-hover: #53ad82;
+  --danger: #d34d44; /* Adjusted danger color for dark theme */
+  --accent-foreground: #0d1511;
+  --input: #2a3b33;
 }
 
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme inline {
   --color-background: var(--background);
+  --color-surface: var(--surface);
   --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-label: var(--label);
+  --color-placeholder: var(--placeholder);
+  --color-border: var(--border);
+  --color-divider: var(--divider);
+  --color-input: var(--input);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-danger: var(--danger);
   --font-sans: var(--font-hanken-grotesk), sans-serif;
   --radius-card: 16px;
 }

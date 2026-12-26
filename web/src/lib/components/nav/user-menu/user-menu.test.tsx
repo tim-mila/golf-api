@@ -44,7 +44,7 @@ describe("renders user menu", async () => {
     });
     expect(themeToggleButton).toBeInTheDocument();
 
-    const signOutButton = screen.getByRole("link", { name: /sign out/i });
+    const signOutButton = screen.getByRole("link", { name: /signout/i });
     expect(signOutButton).toBeInTheDocument();
     expect(signOutButton).toHaveAttribute("href", "/auth/logout");
   });

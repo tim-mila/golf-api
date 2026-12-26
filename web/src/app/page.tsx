@@ -1,6 +1,6 @@
 import { auth0 } from "@/lib/auth0";
 import { redirect } from "next/navigation";
-import LinkButton from "@/lib/components/link-button/link-button";
+import { ButtonLink } from "@/lib/components/button/button";
 
 export default async function Home() {
   const session = await auth0.getSession();
@@ -15,7 +15,7 @@ export default async function Home() {
         <h1 className="text-4xl font-bold tracking-tight">Fairway.</h1>
         <p>Know your number.</p>
       </div>
-      <LinkButton href="/auth/login?returnTo=/dashboard">Sign In</LinkButton>
+      <ButtonLink href="/auth/login?returnTo=/dashboard">Sign In</ButtonLink>
     </main>
   );
 }

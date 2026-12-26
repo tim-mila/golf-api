@@ -4,7 +4,7 @@ import SignOutButton from "./sign-out-button";
 
 test("renders sign out link", () => {
   render(<SignOutButton />);
-  const signOutLink = screen.getByRole("link", { name: /sign out/i });
+  const signOutLink = screen.getByRole("link", { name: /signout/i });
   expect(signOutLink).toBeInTheDocument();
   expect(signOutLink).toHaveAttribute("href", "/auth/logout");
 });

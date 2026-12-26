@@ -22,13 +22,15 @@ describe("CoursesList", () => {
     expect(table).toBeInTheDocument();
 
     const clubCell = getByRole("cell", { name: /Test Club 1/i });
-    const courseCell = getByRole("cell", { name: /Test Course 1/i });
+    const courseCell = getByRole("cell", { name: /^Test Course 1/i });
     const locationCell = getByRole("cell", {
       name: /Test City 1, CA/i,
     });
+    const editCourseCell = getByRole("cell", { name: /Edit Test Course 1/i });
 
     expect(clubCell).toBeInTheDocument();
     expect(courseCell).toBeInTheDocument();
     expect(locationCell).toBeInTheDocument();
+    expect(editCourseCell).toBeInTheDocument();
   });
 });

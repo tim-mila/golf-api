@@ -1,7 +1,7 @@
 "use client";
 
 import { useTheme } from "next-themes";
-import Button from "@/lib/components/button/button";
+import { Button } from "@/lib/components/button/button";
 
 const DARK: string = "dark";
 const LIGHT: string = "light";
@@ -11,10 +11,8 @@ export function ThemeToggle() {
 
   return (
     <Button
-      props={{
-        onClick: () => setTheme(theme === DARK ? LIGHT : DARK),
-        "aria-label": "theme-toggle",
-      }}
+      onClick={() => setTheme(theme === DARK ? LIGHT : DARK)}
+      aria-label={"theme-toggle"}
     >
       <svg
         className="hidden dark:block w-6 h-6"

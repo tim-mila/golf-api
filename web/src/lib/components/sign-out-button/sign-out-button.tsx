@@ -1,5 +1,5 @@
-import LinkButton from "@/lib/components/link-button/link-button";
+import { ButtonLink } from "@/lib/components/button/button";
 
 export default function SignOutButton() {
-  return <LinkButton href="/auth/logout">Sign Out</LinkButton>;
+  return <ButtonLink href="/auth/logout">Signout</ButtonLink>;
 }
