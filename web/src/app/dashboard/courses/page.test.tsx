@@ -28,15 +28,19 @@ describe("CoursesPage", () => {
       name: /Test Club 1/i,
     });
     const courseCell = await screen.findByRole("cell", {
-      name: /Test Course 1/i,
+      name: /^Test Course 1/i,
     });
     const locationCell = await screen.findByRole("cell", {
       name: /Test City 1, CA/i,
+    });
+    const editCell = await screen.findByRole("cell", {
+      name: /Edit Test Course 1/i,
     });
 
     expect(clubCell).toBeInTheDocument();
     expect(courseCell).toBeInTheDocument();
     expect(locationCell).toBeInTheDocument();
+    expect(editCell).toBeInTheDocument();
   });
 
   test("should render the CoursesPage component with no courses", async () => {

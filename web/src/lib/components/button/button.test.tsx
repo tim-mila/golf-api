@@ -1,9 +1,16 @@
-import { render } from "@testing-library/react";
-import { expect, test } from "vitest";
-import Button from "./button";
+import { render, screen } from "@testing-library/react";
+import { describe, expect, test } from "vitest";
+import { Button, ButtonLink } from "./button";
 
-test("button test", () => {
-  render(<Button onClick={() => {}}>Hello World</Button>);
+describe("it should render buttons", () => {
+  test("button test", () => {
+    render(<Button onClick={() => {}}>Hello World</Button>);
 
-  expect(document.querySelector("button")?.textContent).toBe("Hello World");
+    expect(screen.getByRole("button")?.textContent).toBe("Hello World");
+  });
+
+  test("button link test", () => {
+    render(<ButtonLink href={"/test"}>Test</ButtonLink>);
+    expect(screen.getByRole("link").textContent).toBe("Test");
+  });
 });
